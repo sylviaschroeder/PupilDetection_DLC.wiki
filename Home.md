@@ -6,3 +6,9 @@ The network is trained to detect 4 edge of the pupil (top, bottom, left, right) 
 
 ![](https://github.com/sylviaschroeder/PupilDetection_DLC/blob/master/DLC%20data/Pupil-Sylvia-2020-04-27/evaluation-results/iteration-0/PupilApr27-trainset95shuffle1/LabeledImages_DLC_resnet50_PupilApr27shuffle1_1030000_snapshot-1030000/Test-2015-09-26_1_SS048_eye-img10014.png?raw=true)
 
+# Prerequisites
+Install [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) as explained [here](https://github.com/DeepLabCut/DeepLabCut) if you haven't done so before. If you run into problems the [Forum](https://forum.image.sc/tag/deeplabcut) is a good place to get answers and find solutions.
+
+# Steps to run trained network on your videos
+## 1. Adjust configuration file
+Open \\
