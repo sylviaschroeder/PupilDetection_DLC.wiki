@@ -1,0 +1,8 @@
+This page will explain in more detail how to use this repo in order to detect the pupil in your videos.
+# Expected video input and output of network
+Your videos should consist of close up images of a mouse's eye like in the image below. I expect that detection will not work well for other views, e.g. videos including the snout.
+
+The network is trained to detect 4 edge of the pupil (top, bottom, left, right) and approximately the centers of the top and bottom eye lids. The image below is one example showing these 6 points as marked by me for training (dots) and as predicted from the network (+).
+
+![](https://github.com/sylviaschroeder/PupilDetection_DLC/blob/master/DLC%20data/Pupil-Sylvia-2020-04-27/evaluation-results/iteration-0/PupilApr27-trainset95shuffle1/LabeledImages_DLC_resnet50_PupilApr27shuffle1_1030000_snapshot-1030000/Test-2015-09-26_1_SS048_eye-img10014.png?raw=true)
+
