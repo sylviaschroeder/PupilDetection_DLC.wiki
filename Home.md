@@ -20,4 +20,9 @@ The following steps are substeps of the DLC pipeline described in detail [here](
 
 1. Open Command Prompt (run as administrator).
 2. `activate DLC-GPU` (if you have installed the version of DLC that uses GPUs, otherwise change this statement accordingly)
-3. 
+3. (optional) `pip install --upgrade deeplabcut`
+4. `ipython`
+5. `import deeplabcut`
+6. `config_path = r'_path to config.yaml_'` (the `r` is only necessary for Windows)
+7. `videos = [_list of paths to the videos you want to analyse_]`
+8. `deeplabcut.analyze_videos(config_path, videos, save_as_csv = True)` (the last argument saves the results also as a .csv file, which can be easily read by many softwares, e.g. Matlab; 
