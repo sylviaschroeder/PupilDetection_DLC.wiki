@@ -34,3 +34,8 @@ The steps here continue from the previous paragraph.
 10. `deeplabcut.plot_trajectories(config_path, videos, showfigures=True)` and/or `deeplabcut.plot_trajectories(config_path, videos,  showfigures=True, filtered=True)`
 11. `deeplabcut.create_labeled_video(config_path, videos, save_frames=True, filtered=True)` (delete last input argument if trajectories not filtered). If `save_frames=True` every video frame will be saved as image together with the predicted markers. You can watch them, e.g., by loading the folder containing all images into [ImageJ](https://imagej.nih.gov/ij/). To check the performance of the results, I found it much more useful to be able to scroll through each image rather than just watching a video (e.g. .mpg4). (Note: DLC will still make a video from the saved images. The resulting video looked very bad in my case. However, the video resulting when calling this function with save_frames=False looked fine)
 
+# Steps to retrain the network if results are unsatisfactory
+1. Choose the video(s) to use for retraining (you will only use a few frames of each). These are typically those where the results were bad. You don't need to add all bad videos if they look similar and the errors were qualitatively similar.
+2. Perform steps 1-6 from [2. Run DLC to label videos](https://github.com/sylviaschroeder/PupilDetection_DLC/wiki#2-run-dlc-to-label-videos).
+3. `videos = [_list of paths to the videos you want to use for retraining_]`
+4. 
