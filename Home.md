@@ -51,6 +51,7 @@ The following steps are substeps of the DLC pipeline described in detail [here](
 
 ## 2c. Graphic interface to label videos.
 Start Anaconda, run: <br/>
+`activate DLC-GPU` <br/>
 `ipython` <br/>
 `import deeplabcut` <br/>
 `deeplabcut.launch_dlc()` <br/>
