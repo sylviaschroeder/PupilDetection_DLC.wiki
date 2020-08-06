@@ -44,8 +44,8 @@ https://github.com/DeepLabCut/DeepLabCut/blob/master/docs/installation.md
 `drive.mount('/content/drive/')
 `%cd '/content/drive/My Drive/'
 4. Provide the paths to the trained network and the videos you wish to annotate. The run video analysis.
-`videofile_path= [r'/content/drive/My Drive/Pupil-Sylvia-2020-04-27/videos/eye.mj2'] # Enter the paths of your videos OR FOLDER you want to grab frames from.
-`path_config_file= r'/content/drive/My Drive/Pupil-Sylvia-2020-04-27/config.yaml'
+`videofile_path= [r'/_path_to_your_video_'] # Enter the paths of your videos OR FOLDER you want to grab frames from.
+`path_config_file= r'/_path_to_your_config_'
 `deeplabcut.analyze_videos(path_config_file,videofile_path, save_as_csv=True)
 5. To create labelled videos:
 `deeplabcut.create_labeled_video(path_config_file,videofile_path)
