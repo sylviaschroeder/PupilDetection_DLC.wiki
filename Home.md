@@ -34,11 +34,11 @@ The following steps are substeps of the DLC pipeline described in detail [here](
 https://github.com/DeepLabCut/DeepLabCut/blob/master/docs/installation.md <br/>
 1. Open google colab notebook (https://colab.research.google.com/notebooks/intro.ipynb) <br/>
 2. Type the following in order to load deeplabcut and provide settings: <br/>
-`!pip install deeplabcut <br/>
-`%tensorflow_version 1.x <br/>
-`import os <br/>
-`os.environ["DLClight"]="True" <br/>
-`import deeplabcut <br/>
+`!pip install deeplabcut` <br/>
+`%tensorflow_version 1.x` <br/>
+`import os` <br/>
+`os.environ["DLClight"]="True"` <br/>
+`import deeplabcut` <br/>
 3. Mount google drive to give the notebook access to it. You should put the videos you want to analyse and the trained network into the google drive.
 `from google.colab import drive
 `drive.mount('/content/drive/')
