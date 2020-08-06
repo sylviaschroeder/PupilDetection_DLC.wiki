@@ -49,7 +49,7 @@ The following steps are substeps of the DLC pipeline described in detail [here](
 5. To create labelled videos: <br/>
 `deeplabcut.create_labeled_video(path_config_file,videofile_path)` <br/>
 
-## 2c. The easiest way to label videos.
+## 2c. Graphic interface to label videos.
 Start Anaconda, run: <br/>
 `ipython` <br/>
 `import deeplabcut` <br/>
