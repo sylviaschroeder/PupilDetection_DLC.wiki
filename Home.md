@@ -51,9 +51,9 @@ The following steps are substeps of the DLC pipeline described in detail [here](
 
 ## 2c. The easiest way to label videos.
 Start Anaconda, run: <br/>
-`ipython`
-`import deeplabcut`
-`deeplabcut.launch_dlc()`
+`ipython` <br/>
+`import deeplabcut` <br/>
+`deeplabcut.launch_dlc()` <br/>
 
 ## 3. Check the labels (optional but recommended)
 The steps here continue from the previous paragraph.
