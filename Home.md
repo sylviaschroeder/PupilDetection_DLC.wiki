@@ -43,7 +43,7 @@ https://github.com/DeepLabCut/DeepLabCut/blob/master/docs/installation.md <br/>
 `from google.colab import drive` <br/>
 `drive.mount('/content/drive/')` <br/>
 `%cd '/content/drive/My Drive/'` <br/>
-4. Provide the paths to the trained network and the videos you wish to annotate. The run video analysis. <br/>
+4. Provide the paths to the trained network and the videos you wish to annotate. Then run video analysis. <br/>
 `videofile_path= [r'/_path_to_your_video_']` # Enter the paths of your videos OR FOLDER you want to grab frames from. <br/>
 `path_config_file= r'/_path_to_your_config_'` <br/>
 `deeplabcut.analyze_videos(path_config_file,videofile_path, save_as_csv=True)` <br/>
