@@ -31,7 +31,7 @@ The following steps are substeps of the DLC pipeline described in detail [here](
 ## 2b. Another way to label videos using google Colab
 
 0. You need to have installed CUDA, GPU driver, Python 3. Instructions can be found [here](https://github.com/DeepLabCut/DeepLabCut/blob/master/docs/installation.md) <br/>
-1. Open [google colab notebook] (https://colab.research.google.com/notebooks/intro.ipynb) <br/>
+1. Open [google colab notebook](https://colab.research.google.com/notebooks/intro.ipynb) <br/>
 2. Type the following in order to load deeplabcut and provide settings: <br/>
 `!pip install deeplabcut` <br/>
 `%tensorflow_version 1.x` <br/>
