@@ -3,6 +3,7 @@
 # How to train DLC to crop videos automatically (Qi)
 
 # How to add new labels/markers (Qi)
+[Forum](https://forum.image.sc/t/adding-more-bodyparts/28252/2)
 
 # How to label frames consistently (Qi)
 
