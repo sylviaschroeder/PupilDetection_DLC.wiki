@@ -4,6 +4,7 @@
 
 # How to add new labels/markers (Qi)
 [Forum](https://forum.image.sc/t/adding-more-bodyparts/28252/2)
+[Forum post](https://github.com/DeepLabCut/DeepLabCut/issues/506)
 
 # How to label frames consistently (Qi)
 
