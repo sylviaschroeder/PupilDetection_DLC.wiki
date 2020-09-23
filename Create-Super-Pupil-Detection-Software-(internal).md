@@ -1,5 +1,16 @@
 # How to merge data from several users and train a new network (Adam)
 
+1. Create a new project and input the directory of all the videos from different datasets(they need to be local and use 'copy_videos=True' is a way) that we want to first train the network and edit the bodyparts to pupil_top, pupil_bot, pupil_nasal, pupil_temporal, lid_top, lid_bot.
+2. There will be folders for each video in the labeled-data folder. Move the folders of the already labeled frames (one .csv file, one .h5 file, and the images of the extracted frames) to this folder and replace them.
+3. Edit the spreadsheets of labeled frames:
+* Open the CollectedData_scorer.csv file from the folder of the labeled video and move the columns to the order as the new 
+project bodyparts order and change the scorer name to the new project scorer name. Change the scorer in the .csv file name to the scorer of the new project. (eg. CollectedData_Anwar.csv to CollectedData_Adam.csv)
+* Delete the CollectedData_scorer.h5 file in the same folder.
+* Repeat this in every folder of the labeled videos.
+* After organising the labeled_data folder, you need to use deeplabcut.convertcsv2h5(config_path) to convert the .csv file and add a .h5 file to every folder of the labeled video (it will ask yes/no to permit conversion of each .csv file).
+
+4. Then you are all set! You can train the dataset now.
+
 # How to train DLC to crop videos automatically (Qi)
 
 # How to add new labels/markers (Qi)
