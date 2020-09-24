@@ -1,6 +1,6 @@
 _The pupil of the mouse in your video(s) might change its size and orientaiton with time and activities. Thus, how we can label points on pupil consistently among different frames is very important for the network training._ 
 ![](/Users/dawndfang/Desktop/eye_example.jpg)
-# Points should be labelled
+# What points should be labelled
 
 Firstly, we would like to introduce how many points and what points should be labelled on the eye for each frame. There are eight points that we would like to suggest ---- four points marked on the pupil and four points on eyelids & eye-corners.
 
