@@ -8,7 +8,7 @@
      to the scorer of the new project. (eg. CollectedData_Anwar.csv to CollectedData_Adam.csv)
    * Delete the CollectedData_scorer.h5 file in the same folder.
    * Repeat this in every folder of the labeled videos.
-   * After organising the labeled_data folder, you need to use deeplabcut.convertcsv2h5(config_path) to convert the .csv file 
+   * After organising the labeled_data folder, you need to use `deeplabcut.convertcsv2h5(config_path)` to convert the .csv file 
      and add a .h5 file to every folder of the labeled video (it will ask yes/no to permit conversion of each .csv file).
 
 4. Then you are all set! You can train the dataset now.
